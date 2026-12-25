@@ -47,6 +47,7 @@ This repository exists to share and preserve these works of mine.
 - [Tenshi eating a corndog](./2025/touhou/_jp_worst_nightmare/README.md)
 - [HR. Manager Koishi Komeiji's Portrait](./2025/ynpp/portraits/koishi_portrait/README.md)
 - [President Nitori Kawashiro's Portrait](./2025/ynpp/portraits/nitori_portrait/README.md)
+- [Signing of the Korean Armistice Agreement](./2025/misc/korean_armistice_argreement/README.md)
 
 ### 2026
 
@@ -62,6 +63,8 @@ This repository exists to share and preserve these works of mine.
 - [Expiration](./2026/touhou/expiration/README.md)
 - [Github Profile Banner](./2026/touhou/github_banner/README.md)
 - [Merry wishes you a 'Merry' Christmas](./2026/touhou/merry_merrying_christmas/README.md)
+- [Renko the Over-Committed Physicist](./2026/touhou/overcommitted_physicist/README.md)
+- [Happy Holidays from the Supreme Headquarters](./2026/touhou/lunarchristmas/README.md)
 
 ## Gallery of Shame
 
