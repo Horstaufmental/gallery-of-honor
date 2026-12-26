@@ -65,6 +65,7 @@ This repository exists to share and preserve these works of mine.
 - [Merry wishes you a 'Merry' Christmas](./2026/touhou/merry_merrying_christmas/README.md)
 - [Renko the Over-Committed Physicist](./2026/touhou/overcommitted_physicist/README.md)
 - [Happy Holidays from the Supreme Headquarters](./2026/touhou/lunarchristmas/README.md)
+- [Importance of Understanding the Terms of Use](./2026/touhou/koishi_fan_art_terms_of_use/README.md)
 
 ## Gallery of Shame
 
